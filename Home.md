@@ -8,4 +8,4 @@ De API is bereikbaar op:
 
 **De Invoervoorziening is nog niet af en nog niet in productie**
 
-> De definitieve adressen voor acceptatie en productie worden ingeregeld op basis van de DNS Settings wiki pagina
+> De definitieve adressen voor acceptatie en productie worden ingeregeld op basis van de [DNS Settings wiki pagina](https://github.com/maykinmedia/sdg-invoervoorziening/wiki/DNS-settings)
