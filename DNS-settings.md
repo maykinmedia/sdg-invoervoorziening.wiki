@@ -23,7 +23,14 @@ De resources die met de API worden ontsloten komen dan beschikbaar op:
 -	https://pdc.data.vng.nl/sdg/api/v1/producten 
 > Deze URL voldoet aan de NL API Strategie
 
-### API endpoints
+## OTAP en Beheer
+Bij SDG maken we gebruik van een OTAP straat. Dat wil zeggen:
+De leverancier heeft per developer een eigen Ontwikkel omgeving en 1 centrale test omgeving waar de software voor de eerste keer wordt geïmplementeerd. Deze omgeving is alleen beschikbaar voor de leverancier en voor de betrokkenen vanuit VNG. 
+VNG organiseert een Acceptatie omgeving en een Productie omgeving. De Productie omgeving is beschikbaar op de bovengenoemde URI’s. de Acceptatieomgeving is beschikbaar op 
+-	https://pdc-acc.vng.nl 
+De Acceptatieomgeving en de Beheer omgeving worden na afloop van het ontwikkel traject / project afgeschermd van het publieke internet dmv ip-adres filtering.
+
+## API endpoints
 
 De endpoints voor de specfieke teksten API 
 
@@ -32,13 +39,6 @@ De endpoints voor de specfieke teksten API
 |Test                | https://sdg-invoervoorziening.maykin.nl/api/v1/| https://sdg-invoervoorziening.maykin.nl/api/v1/organisaties|
 |Acceptatie          | https://pdc-acc.data.vng.nl/sdg/api/v1/| https://pdc-acc.data.vng.nl/sdg/api/v1/catalogi|
 |Productie           | https://pdc.data.vng.nl/sdg/api/v1/| https://pdc-acc.data.vng.nl/sdg/api/v1/producten|
-
-## OTAP en Beheer
-Bij SDG maken we gebruik van een OTAP straat. Dat wil zeggen:
-De leverancier heeft per developer een eigen Ontwikkel omgeving en 1 centrale test omgeving waar de software voor de eerste keer wordt geïmplementeerd. Deze omgeving is alleen beschikbaar voor de leverancier en voor de betrokkenen vanuit VNG. 
-VNG organiseert een Acceptatie omgeving en een Productie omgeving. De Productie omgeving is beschikbaar op de bovengenoemde URI’s. de Acceptatieomgeving is beschikbaar op 
--	https://pdc-acc.vng.nl 
-De Acceptatieomgeving en de Beheer omgeving worden na afloop van het ontwikkel traject / project afgeschermd van het publieke internet dmv ip-adres filtering.
 
 ## DNS records
 ### aangevraagd:
