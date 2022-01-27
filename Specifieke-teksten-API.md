@@ -1,3 +1,13 @@
+## API specificatie
+
+De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 formaat.
+
+| Versie          | API specificatie |
+|:-------------------|:-------|
+| latest          | [ReDoc](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/maykinmedia/sdg-invoervoorziening/master/src/openapi.yaml), [Swagger](https://petstore.swagger.io/?url=https://raw.githubusercontent.com/maykinmedia/sdg-invoervoorziening/master/src/openapi.yaml>) |
+
+Zie: [Alle versies en wijzigingen](https://github.com/maykinmedia/sdg-invoervoorziening/blob/master/CHANGELOG.rst)
+
 ## API endpoints
 
 De endpoints voor de specfieke teksten API 
