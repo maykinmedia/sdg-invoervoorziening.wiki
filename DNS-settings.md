@@ -30,16 +30,6 @@ VNG organiseert een Acceptatie omgeving en een Productie omgeving. De Productie 
 -	https://pdc-acc.vng.nl 
 De Acceptatieomgeving en de Beheer omgeving worden na afloop van het ontwikkel traject / project afgeschermd van het publieke internet dmv ip-adres filtering.
 
-## API endpoints
-
-De endpoints voor de specfieke teksten API 
-
-| omgeving    | adres  | voorbeeld path | 
-|:-------------------|:-------|:-------|
-|Test                | https://sdg-invoervoorziening.maykin.nl/api/v1/| https://sdg-invoervoorziening.maykin.nl/api/v1/organisaties|
-|Acceptatie          | https://pdc-acc.data.vng.nl/sdg/api/v1/| https://pdc-acc.data.vng.nl/sdg/api/v1/catalogi|
-|Productie           | https://pdc.data.vng.nl/sdg/api/v1/| https://pdc-acc.data.vng.nl/sdg/api/v1/producten|
-
 ## DNS records
 ### aangevraagd:
 | naam               | type  | waarde               | ttl   |
