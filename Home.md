@@ -19,4 +19,4 @@ De testomgeving is beschikbaar op
 
 > De definitieve adressen voor acceptatie en productie worden ingeregeld op basis van de [DNS Settings wiki pagina](https://github.com/maykinmedia/sdg-invoervoorziening/wiki/DNS-settings)
 
-Documentatie van de [Specifieke teksten API]
+Pagina van de [Specifieke teksten API](https://github.com/maykinmedia/sdg-invoervoorziening/wiki/Specifieke-teksten-API)
