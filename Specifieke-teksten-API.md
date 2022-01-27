@@ -1,6 +1,6 @@
 
 De API is bereikbaar op:
-- [api.data.vng.maykin.nl/sdg/api/v1](https://api.data.vng.maykin.nl/sdg/api/v1)
+- [pdc.data.vng.nl/sdg/api/v1](https://pdc.data.vng.nl/sdg/api/v1)
 > - [catalogi](https://pdc.data.vng.nl/sdg/api/v1/catalogi)
 > - [producten](https://pdc.data.vng.nl/sdg/api/v1/producten)
 > - [organisaties](https://pdc.data.vng.nl/sdg/api/v1/organisaties)
