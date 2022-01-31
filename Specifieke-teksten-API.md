@@ -21,7 +21,10 @@ Afnemers moeten de zekerheid hebben dat zij de door gemeenten beheerde teksten o
 - Aan bekende afnemers (voor nu 4 portalen) moet kunnen worden gegarandeerd dat 10 productbeschrijvingen per seconde kunnen worden opgehaald.
 Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelijke gebruikgegevens kunnen worden vastgesteld.
 
-## Specifieke teksten API specificatie
+## Testen
+
+# Invoervoorziening
+## Specifieke teksten API van de 
 
 De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 formaat.
 
