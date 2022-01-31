@@ -1,44 +1,50 @@
 # Algemene API afspraken
 - De data de die met de API wordt ontsloten is publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
 
-
 ## Welke standaarden zijn gevolgd
-### SDG informatiemodel
+
+Dit resulteert in een gestandaardiseerde API die gebaseerd is op:
+- Dit zijn de [OpenAPI](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) [](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) [Specification](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) en
+- de [REST-API Design Rules](https://www.forumstandaardisatie.nl/open-standaarden/rest-api-design-rules).
+
+## SDG informatiemodel
 
 De API specificatie is gebaseerd op het SDG informatiemodel.
 
-### Open API Specification
+De OAS voldoet aan de volgende eisen:
+- de naamgeving van de attributen volgt de naamgeving in het informatiemodel, tenzij er goede redenen zijn om hiervan af te wijken.
+- ieder attribuut volgt het formaat voorgeschreven in de informatiemodel.
+- ieder attribuut wordt voorzien van een description en example
 
-Dit resulteert in een gestandaardiseerde API die gebaseerd is op:
-- We ontwikkelen API-first in lijn met de NL API strategie en de recent gepubliceerde API standaarden bij het forum standaardisatie. 
-   - Dit zijn de OpenAPI Specification en 
-   - de REST-API Design Rules.
+## Non-functionals
+### Beveiliging API
 
-### Welke aanvullende keuzen zijn gemaakt
-- ieder element wordt voorzien van een description en example
-
-## Beveiliging API
 De Producten API ontsluit de productbeschrijvingen naar de nationale portalen en mogelijk ook naar gemeenten en andere geïnteresseerden. De productbeschrijvingen zijn publieke data.
 - De Producten API is publiek toegankelijk om te lezen
+
 Afnemers moeten de zekerheid hebben dat zij de door gemeenten beheerde teksten ophalen
-- De Producten API authenticeert zichzelf met een (PKI) certificaat, opdat de Nationale portalen de zekerheid hebben productteksten van gemeenten te publiceren.
+- De Producten API authenticeert zichzelf met een certificaat, opdat de Nationale portalen de zekerheid hebben productteksten van gemeenten te publiceren.
 - De NP halen daartoe gegevens op bij het domein vng.nl
 - We accepteren alleen TLS 1.2 & 1.3 & door het NCSC goedgekeurde cipher suites (overeenkomstig de digikoppeling security @@@document verwijzing)
 - SSL Labs geeft een minimale score van "A"
 - Internet.nl geeft een minimale site score van 80%
+   - IPv6 wordt nu door de invoervoorziening niet ondersteund. Nog nader te bepalen of dit een eis is.
 
-## Snelheid
+### Snelheid
 - Anonieme afnemers hebben geen garantie op responstijd
 - Bekende afnemers (met API key) kunnen onbeperkt opvragen met een gegarandeerde responsetijd:
   - Enkelvoudige opvragingen (één product van één gemeente) maximaal 0,1 seconden
   - Meervoudige opvragingen maximaal 0,5 seconden
-## Capaciteit 
+
+### Capaciteit 
 - Anonieme afnemers kunnen onbeperkt opvragen, maar worden bij grote aantallen in de snelheid geknepen.
 - Aan bekende afnemers (voor nu 4 portalen) moet kunnen worden gegarandeerd dat 10 productbeschrijvingen per seconde kunnen worden opgehaald.
 Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelijke gebruik gegevens kunnen worden vastgesteld.
 
 ## Testen
 - De API is te testen/proberen via Swagger en de wens is nog om een publieke postman collectie op te zetten om te testen?
+- De API's kunnen door de partijen over en weer worden getest in een ketentestomgeving.
+   - bij voorkeur is de ketentestomgeving gelijk aan de acceptatieomgeving.
 
 # Invoervoorziening
 
