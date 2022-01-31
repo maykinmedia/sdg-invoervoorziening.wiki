@@ -12,9 +12,9 @@ Dit resulteert in een gestandaardiseerde API die gebaseerd is op:
 De API specificatie is gebaseerd op het SDG informatiemodel. 
 
 De OAS voldoet aan de volgende eisen:
-- de naamgeving van de attributen volgt de naamgeving in het informatiemodel, tenzij er goede redenen zijn om hiervan af te wijken.
+- de naamgeving van de attributen volgt de naamgeving in het informatiemodel
 - ieder attribuut volgt het formaat voorgeschreven in de informatiemodel.
-- ieder attribuut wordt voorzien van een description en example
+- ieder attribuut wordt voorzien van een `description` en `example`
 
 De actuele versie van het SDG informatiemodel is te vinden op de Teams omgeving van bNC (ICTU). Voor eenvoudige naslag hier het [Informatie model 1.5.xlsx](https://github.com/maykinmedia/sdg-invoervoorziening/files/7898086/Informatie.model.1.5.xlsx). Het versienummer is welliswaar 1.5, maar inhoudelijk is dit hetzelfde als 1.4. Verschil is dat deze 1.5 versie een bijgewerkt class-diagram bevat.
 ## Non-functionals
