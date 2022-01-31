@@ -28,14 +28,12 @@ De specifieke teksten API kan bijvoorbeeld met Swaggerhub uitgeprobeerd worden
 - https://app.swaggerhub.com/apis/APIStrategy/sdg-invoervoorziening_api/1.0.0
 
 ## Testen met de API Testvoorziening (ATV)
-De specifieke teksten API wordt geautomatiseert getest met behulp van de [API Testvoorziening](https://api-test.nl).
+De specifieke teksten API wordt geautomatiseert getest met behulp van de [API Testvoorziening](https://api-test.nl). De ATV is vrij te gebruiken na registratie.
 
-Hier vind je de postman [testscripts](https://github.com/maykinmedia/sdg-invoervoorziening/tree/master/testscripts)
+[![Status badge](https://shields.api-test.nl/endpoint.svg?style=for-the-badge&url=https%3A//api-test.nl/api/v1/provider-latest-badge/1ddb592c-6de2-4f5b-a817-5a5cfd909df2/)](https://api-test.nl/server/8/a1da2218-e7b3-4685-8b4f-29402c030860/1ddb592c-6de2-4f5b-a817-5a5cfd909df2/latest/)
 
-Om de testen te kunnen bekijken kun je je eenvoudig registreren op de ATV.
+De API wordt getest met postman [testscripts](https://github.com/maykinmedia/sdg-invoervoorziening/tree/master/testscripts)
 
-## Specfifieke testen API open vragen
-- instelling rate limiting?
-- uitgifte API key's?
-- opzet postman collectie tbv testen?
-
+## Specifieke testen API openstaande vragen
+- wat zijn de ingestelde rate limits?
+- wat is het proces voor uitgifte API key's?
