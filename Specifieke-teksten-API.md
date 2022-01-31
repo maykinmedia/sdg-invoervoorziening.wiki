@@ -5,6 +5,22 @@
 ### Welke keuzen binnen de standaard zijn gemaakt
 ### Welke aanvullende keuzen zijn gemaakt
 
+## Beveiliging API
+De Producten API ontsluit de productbeschrijvingen naar de nationale portalen en mogelijk ook naar gemeenten en andere geïnteresseerden. De productbeschrijvingen zijn publieke data.
+- De Producten API is publiek toegankelijk om te lezen
+Afnemers moeten de zekerheid hebben dat zij de door gemeenten beheerde teksten ophalen
+- De Producten API authentiseert zichzelf met een (PKI) certificaat, opdat de Nationale portalen de zekerheid hebben productteksten van gemeenten te publiceren.
+
+## Snelheid
+- Anonieme afnemers hebben geen garantie op responsetijd
+- Bekende afnemers (met API key) kunnen onbeperkt opvragen met een gegarandeerde responsetijd:
+  - Enkelvoudige opvragingen (één product van één gemeente) maximaal 0,1 seconden
+  - Meervoudige opvragingen maximaal 0,5 seconden
+## Capaciteit 
+- Anonieme afnemers kunnen onbeperkt opvragen, maar worden bij grote aantallen in de snelheid geknepen.
+- Aan bekende afnemers (voor nu 4 portalen) moet kunnen worden gegarandeerd dat 10 productbeschrijvingen per seconde kunnen worden opgehaald.
+Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelijke gebruikgegevens kunnen worden vastgesteld.
+
 ## Specifieke teksten API specificatie
 
 De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 formaat.
