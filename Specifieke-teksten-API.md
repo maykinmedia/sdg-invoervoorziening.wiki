@@ -1,4 +1,4 @@
-# Algemene API afspraken
+# API afspraken
 - De data de die met de API wordt ontsloten is publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
 
 ## Welke standaarden zijn gevolgd
@@ -46,9 +46,17 @@ Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelij
 - De API's kunnen door de partijen over en weer worden getest in een ketentestomgeving.
    - bij voorkeur is de ketentestomgeving gelijk aan de acceptatieomgeving.
 
-# Invoervoorziening
+## API open vraagstukken
+- uitgifte API key's?
+- instelling rate limiting?
+- opzet postman collectie tbv testen?
+- publictie API op developer.overheid.nl?
+- IPV6
 
-## Specifieke teksten API
+
+# Invoervoorziening specifieke teksten API 
+
+## Open API Specificatie (OAS)
 
 De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 formaat.
 
@@ -68,18 +76,11 @@ De endpoints voor de specifieke teksten API
 |Acceptatie          | https://pdc-acc.data.vng.nl/sdg/api/v1/|  [catalogi](https://pdc-acc.data.vng.nl/sdg/api/v1/catalogi) | [producten](https://pdc-acc.data.vng.nl/sdg/api/v1/producten) | [organisaties](https://pdc-acc.data.vng.nl/sdg/api/v1/organisaties) | [locaties](https://pdc-acc.data.vng.nl/sdg/api/v1/locaties) |
 |Productie           | https://pdc.data.vng.nl/sdg/api/v1/| [catalogi](https://pdc.data.vng.nl/sdg/api/v1/catalogi) | [producten](https://pdc.data.vng.nl/sdg/api/v1/producten) | [organisaties](https://pdc.data.vng.nl/sdg/api/v1/organisaties) | [locaties](https://pdc.data.vng.nl/sdg/api/v1/locaties) |
 
-## Uitproberen specifieke teksten API in Swagger
+## Uitproberen in Swagger
+De specifieke teksten API kan bijvoorbeeld met Swaggerhub uitgeprobeerd worden
 - https://app.swaggerhub.com/apis/APIStrategy/sdg-invoervoorziening_api/1.0.0
 
-## verificatie van de beveiligings instellingen:
+## Verificatie van de beveiligings instellingen:
 - de TLS configuratie voldoet op basis van de analyse van SSL labs: https://www.ssllabs.com/ssltest/analyze.html?d=pdc-acc.data.vng.nl&hideResults=on 
 - Ook de productie omgeving voldoet: https://www.ssllabs.com/ssltest/analyze.html?d=pdc.data.vng.nl&hideResults=on
 - ook internet.nl test geeft een goede score van > 80% zie: https://internet.nl/site/pdc.data.vng.nl/1482553/#control-panel-29
-
-## API open vraagstukken
-
-- uitgifte API key's?
-- instelling rate limiting?
-- opzet postman collectie tbv testen?
-- publictie API op developer.overheid.nl?
-- IPV6
