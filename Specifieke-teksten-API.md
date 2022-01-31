@@ -1,14 +1,21 @@
 # Algemene API afspraken
 - De data de die met de API wordt ontsloten is publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
-- Iedere API wordt gespecificeerd op basis van OAS3
-- ieder element wordt voorzien van een description en example
 
-## Voorbeeld van de API in Swagger
-- https://app.swaggerhub.com/apis/APIStrategy/sdg-invoervoorziening_api/1.0.0
 
 ## Welke standaarden zijn gevolgd
-### Welke keuzen binnen de standaard zijn gemaakt
+### SDG informatiemodel
+
+De API specificatie is gebaseerd op het SDG informatiemodel.
+
+### Open API Specification
+
+Dit resulteert in een gestandaardiseerde API die gebaseerd is op:
+- We ontwikkelen API-first in lijn met de NL API strategie en de recent gepubliceerde API standaarden bij het forum standaardisatie. 
+   - Dit zijn de OpenAPI Specification en 
+   - de REST-API Design Rules.
+
 ### Welke aanvullende keuzen zijn gemaakt
+- ieder element wordt voorzien van een description en example
 
 ## Beveiliging API
 De Producten API ontsluit de productbeschrijvingen naar de nationale portalen en mogelijk ook naar gemeenten en andere geïnteresseerden. De productbeschrijvingen zijn publieke data.
@@ -50,6 +57,9 @@ De endpoints voor de specifieke teksten API
 |Test                | https://sdg-invoervoorziening.maykin.nl/api/v1/| [catalogi](https://sdg-invoervoorziening.maykin.nl/api/v1/catalogi) | [producten](https://sdg-invoervoorziening.maykin.nl/api/v1/producten) | [organisaties](https://sdg-invoervoorziening.maykin.nl/api/v1/organisaties) | [locaties](https://sdg-invoervoorziening.maykin.nl/api/v1/locaties) |
 |Acceptatie          | https://pdc-acc.data.vng.nl/sdg/api/v1/|  [catalogi](https://pdc-acc.data.vng.nl/sdg/api/v1/catalogi) | [producten](https://pdc-acc.data.vng.nl/sdg/api/v1/producten) | [organisaties](https://pdc-acc.data.vng.nl/sdg/api/v1/organisaties) | [locaties](https://pdc-acc.data.vng.nl/sdg/api/v1/locaties) |
 |Productie           | https://pdc.data.vng.nl/sdg/api/v1/| [catalogi](https://pdc.data.vng.nl/sdg/api/v1/catalogi) | [producten](https://pdc.data.vng.nl/sdg/api/v1/producten) | [organisaties](https://pdc.data.vng.nl/sdg/api/v1/organisaties) | [locaties](https://pdc.data.vng.nl/sdg/api/v1/locaties) |
+
+## Uitproberen specifieke teksten API in Swagger
+- https://app.swaggerhub.com/apis/APIStrategy/sdg-invoervoorziening_api/1.0.0
 
 ## API vraagstukken
 
