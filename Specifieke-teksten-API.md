@@ -22,19 +22,23 @@ De Producten API ontsluit de productbeschrijvingen naar de nationale portalen en
 - De Producten API is publiek toegankelijk om te lezen
 Afnemers moeten de zekerheid hebben dat zij de door gemeenten beheerde teksten ophalen
 - De Producten API authenticeert zichzelf met een (PKI) certificaat, opdat de Nationale portalen de zekerheid hebben productteksten van gemeenten te publiceren.
-- De NP halen daartoe gegvens op bij het domein vng.nl
+- De NP halen daartoe gegevens op bij het domein vng.nl
+- We accepteren alleen TLS 1.2 & 1.3 & door het NCSC goedgekeurde cipher suites (overeenkomstig de digikoppeling security @@@document verwijzing)
+- SSL Labs geeft een minimale score van "A"
+- Internet.nl geeft een minimale site score van 80%
 
 ## Snelheid
-- Anonieme afnemers hebben geen garantie op responsetijd
+- Anonieme afnemers hebben geen garantie op responstijd
 - Bekende afnemers (met API key) kunnen onbeperkt opvragen met een gegarandeerde responsetijd:
   - Enkelvoudige opvragingen (één product van één gemeente) maximaal 0,1 seconden
   - Meervoudige opvragingen maximaal 0,5 seconden
 ## Capaciteit 
 - Anonieme afnemers kunnen onbeperkt opvragen, maar worden bij grote aantallen in de snelheid geknepen.
 - Aan bekende afnemers (voor nu 4 portalen) moet kunnen worden gegarandeerd dat 10 productbeschrijvingen per seconde kunnen worden opgehaald.
-Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelijke gebruikgegevens kunnen worden vastgesteld.
+Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelijke gebruik gegevens kunnen worden vastgesteld.
 
 ## Testen
+- De API is te testen/proberen via Swagger en de wens is nog om een publieke postman collectie op te zetten om te testen?
 
 # Invoervoorziening
 
@@ -61,11 +65,15 @@ De endpoints voor de specifieke teksten API
 ## Uitproberen specifieke teksten API in Swagger
 - https://app.swaggerhub.com/apis/APIStrategy/sdg-invoervoorziening_api/1.0.0
 
-## API vraagstukken
+## verificatie van de beveiligings instellingen:
+- de TLS configuratie voldoet op basis van de analyse van SSL labs: https://www.ssllabs.com/ssltest/analyze.html?d=pdc-acc.data.vng.nl&hideResults=on 
+- Ook de productie omgeving voldoet: https://www.ssllabs.com/ssltest/analyze.html?d=pdc.data.vng.nl&hideResults=on
+- ook internet.nl test geeft een goede score van > 80% zie: https://internet.nl/site/pdc.data.vng.nl/1482553/#control-panel-29
+
+## API open vraagstukken
 
 - uitgifte API key's?
 - instelling rate limiting?
-- inrichting certificaten?
-- instellingen security / TLS configuratie?
 - opzet postman collectie tbv testen?
 - publictie API op developer.overheid.nl?
+- IPV6
