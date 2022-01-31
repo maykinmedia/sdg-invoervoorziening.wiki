@@ -1,8 +1,8 @@
 ## Algemene afspraken
 - De data de die met de API's worden ontsloten zijn publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
-- We onderkennen 2 type API's. Generieke content API's (van de Nationale Portalen (NP)) en Specifieke content API's (van de Decentrale Overheden (DO))
-- We onderkennen 2 aanbieders van Generieke content API's (DOP & DPC)
-- We onderkennen 3 aanbieders van Specifieke content API's (VNG, IPO, UVW)
+- We onderkennen 2 type API's. Generieke teksten API's (van de Nationale Portalen (NP)) en Specifieke teksten API's (van de Decentrale Overheden (DO))
+- We onderkennen 2 aanbieders van Generieke teksten API's (DOP & DPC)
+- We onderkennen 3 aanbieders van Specifieke teksten API's (VNG, IPO, UVW)
 
 ## Welke standaarden zijn gevolgd
 
