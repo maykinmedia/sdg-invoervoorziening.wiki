@@ -1,4 +1,4 @@
-# API afspraken
+## Algemene afspraken
 - De data de die met de API wordt ontsloten is publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
 
 ## Welke standaarden zijn gevolgd
