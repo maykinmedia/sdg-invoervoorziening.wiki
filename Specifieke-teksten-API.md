@@ -24,7 +24,8 @@ Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelij
 ## Testen
 
 # Invoervoorziening
-## Specifieke teksten API van de 
+
+## Specifieke teksten API
 
 De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 formaat.
 
