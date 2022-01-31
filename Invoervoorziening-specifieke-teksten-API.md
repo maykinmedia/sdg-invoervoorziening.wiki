@@ -1,5 +1,3 @@
-# Invoervoorziening specifieke teksten API 
-
 ## Open API Specificatie (OAS)
 
 De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 formaat.
