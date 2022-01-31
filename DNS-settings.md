@@ -31,21 +31,13 @@ VNG organiseert een Acceptatie omgeving en een Productie omgeving. De Productie 
 De Acceptatieomgeving en de Beheer omgeving worden na afloop van het ontwikkel traject / project afgeschermd van het publieke internet dmv ip-adres filtering.
 
 ## DNS records
-### aangevraagd:
+### beschikbaar op 31-01-2022:
 | naam               | type  | waarde               | ttl   |
 |:-------------------|-------|:---------------------|------:|
-|pdc.vng.nl          | A     | 52.142.236.51        | 3600  |
-|data.vng.nl         | CNAME | pdc.vng.nl           | 3600  |
-
-### nog te regelen:
-| naam               | type  | waarde               | ttl   |
-|:-------------------|-------|:---------------------|------:|
-|pdc-acc.vng.nl      | A     | nntb                 | 3600  |
+|pdc.vng.nl          | A     | 20.107.8.142         | 3600  |
+|pdc-acc.vng.nl      | A     | 52.148.193.2         | 3600  |
 |pdc.data.vng.nl     | CNAME | pdc.vng.nl           | 3600  |
 |pdc-acc.data.vng.nl | CNAME | pdc-acc.vng.nl       | 3600  |
 
 ---
 
-##Todo:  
-[] 3 records aanvragen. 
-[] huidige CNAME record verwijderen. 
