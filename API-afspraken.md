@@ -9,13 +9,14 @@ Dit resulteert in een gestandaardiseerde API die gebaseerd is op:
 
 ## SDG informatiemodel
 
-De API specificatie is gebaseerd op het SDG informatiemodel.
+De API specificatie is gebaseerd op het SDG informatiemodel. 
 
 De OAS voldoet aan de volgende eisen:
 - de naamgeving van de attributen volgt de naamgeving in het informatiemodel, tenzij er goede redenen zijn om hiervan af te wijken.
 - ieder attribuut volgt het formaat voorgeschreven in de informatiemodel.
 - ieder attribuut wordt voorzien van een description en example
 
+De actuele versie van het SDG informatiemodel is te vinden op de Teams omgeving van bNC (ICTU). Voor eenvoudige naslag hier het [Informatie model 1.5.xlsx](https://github.com/maykinmedia/sdg-invoervoorziening/files/7898086/Informatie.model.1.5.xlsx). Het versienummer is welliswaar 1.5, maar inhoudelijk is dit hetzelfde als 1.4. Verschil is dat deze 1.5 versie een bijgewerkt class-diagram bevat.
 ## Non-functionals
 ### Beveiliging API
 
@@ -40,6 +41,10 @@ Afnemers moeten de zekerheid hebben dat zij de door gemeenten beheerde teksten o
 - Anonieme afnemers kunnen onbeperkt opvragen, maar worden bij grote aantallen in de snelheid geknepen.
 - Aan bekende afnemers (voor nu 4 portalen) moet kunnen worden gegarandeerd dat 10 productbeschrijvingen per seconde kunnen worden opgehaald.
 Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelijke gebruik gegevens kunnen worden vastgesteld.
+
+## Endpoints
+Er is per koepel één endpoint voor alle deelnemende organisaties en talen.
+Er is per portaal één endpoint voor beide talen
 
 ## Testen
 - De API is te testen/proberen via Swagger en de wens is nog om een publieke postman collectie op te zetten om te testen?
