@@ -46,8 +46,8 @@ Afnemers moeten de zekerheid hebben dat zij de door gemeenten beheerde teksten o
 Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelijke gebruik gegevens kunnen worden vastgesteld.
 
 ## Endpoints
-Er is per koepel één endpoint voor alle deelnemende organisaties en talen.
-Er is per portaal één endpoint voor beide talen
+* Er is per koepel één endpoint voor alle deelnemende organisaties en talen.
+* Er is per portaal één endpoint voor beide talen
 
 ## Testen
 - De API is te testen/proberen via Swagger en de wens is nog om een publieke postman collectie op te zetten om te testen?
