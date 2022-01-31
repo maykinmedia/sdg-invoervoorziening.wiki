@@ -1,11 +1,14 @@
 ## Algemene afspraken
-- De data de die met de API wordt ontsloten is publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
+- De data de die met de API's worden ontsloten zijn publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
+- We onderkennen 2 type API's. Generieke content API's (van de Nationale Portalen (NP)) en Specifieke content API's (van de Decentrale Overheden (DO))
+- We onderkennen 2 aanbieders van Generieke content API's (DOP & DPC)
+- We onderkennen 3 aanbieders van Specifieke content API's (VNG, IPO, UVW)
 
 ## Welke standaarden zijn gevolgd
 
-Dit resulteert in een gestandaardiseerde API die gebaseerd is op:
-- Dit zijn de [OpenAPI](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) [](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) [Specification](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) en
-- de [REST-API Design Rules](https://www.forumstandaardisatie.nl/open-standaarden/rest-api-design-rules).
+Dit resulteert in een gestandaardiseerde API die gebaseerd dient te zijn op:
+- De [OpenAPI](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) [](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) [Specification](https://www.forumstandaardisatie.nl/open-standaarden/openapi-specification) en
+- De [REST-API Design Rules](https://www.forumstandaardisatie.nl/open-standaarden/rest-api-design-rules).
 
 ## SDG informatiemodel
 
