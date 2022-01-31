@@ -1,3 +1,6 @@
+## Algemene API afspraken
+- De data de die met de API wordt ontsloten is pulieke data en deze dient laagdrempelig direct toegankelijk te zijn.
+
 ## API specificatie
 
 De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 formaat.
