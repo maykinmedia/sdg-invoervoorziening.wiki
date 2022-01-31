@@ -43,12 +43,10 @@ Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelij
 
 ## Testen
 - De API is te testen/proberen via Swagger en de wens is nog om een publieke postman collectie op te zetten om te testen?
+- testscripts van een API (bv. postman collectie) worden tussen de partijen gedeeld
 - De API's kunnen door de partijen over en weer worden getest in een ketentestomgeving.
    - bij voorkeur is de ketentestomgeving gelijk aan de acceptatieomgeving.
 
 ## API open vraagstukken
-- uitgifte API key's?
-- instelling rate limiting?
-- opzet postman collectie tbv testen?
-- publictie API op developer.overheid.nl?
-- IPV6
+- publicatie API op developer.overheid.nl?
+- Is IPV6 een eis?
