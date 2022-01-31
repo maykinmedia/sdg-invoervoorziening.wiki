@@ -1,8 +1,6 @@
 ## Algemene afspraken
 - De data de die met de API's worden ontsloten zijn publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
 - We onderkennen 2 type API's. Generieke teksten API's (van de Nationale Portalen (NP)) en Specifieke teksten API's (van de Decentrale Overheden (DO))
-- We onderkennen 2 aanbieders van Generieke teksten API's (DOP & DPC)
-- We onderkennen 3 aanbieders van Specifieke teksten API's (VNG, IPO, UVW)
 
 ## Welke standaarden zijn gevolgd
 
@@ -46,8 +44,11 @@ Afnemers moeten de zekerheid hebben dat zij de door gemeenten beheerde teksten o
 Deze eisen gelden als de voorlopige eisen, totdat deze op basis van daadwerkelijke gebruik gegevens kunnen worden vastgesteld.
 
 ## Endpoints
-* Er is per koepel één endpoint voor alle deelnemende organisaties en talen.
-* Er is per portaal één endpoint voor beide talen
+- Er is per DO (koepel) één endpoint voor alle organisaties en beide talen.
+- Er is per NP één endpoint voor beide talen
+- We onderkennen 2 aanbieders van Generieke teksten API's (DOP & DPC)
+- We onderkennen 3 aanbieders van Specifieke teksten API's (VNG, IPO, UVW)
+- in totaal dus 5 endpoint
 
 ## Testen
 - De API is te testen/proberen via Swagger en de wens is nog om een publieke postman collectie op te zetten om te testen?
