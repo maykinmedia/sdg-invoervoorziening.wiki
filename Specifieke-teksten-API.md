@@ -1,5 +1,10 @@
-## Algemene API afspraken
+# Algemene API afspraken
 - De data de die met de API wordt ontsloten is publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
+- Iedere API wordt gespecificeerd op basis van OAS3
+- ieder element wordt voorzien van een description en example
+
+## Voorbeeld van de API in Swagger
+- https://app.swaggerhub.com/apis/APIStrategy/sdg-invoervoorziening_api/1.0.0
 
 ## Welke standaarden zijn gevolgd
 ### Welke keuzen binnen de standaard zijn gemaakt
@@ -9,7 +14,8 @@
 De Producten API ontsluit de productbeschrijvingen naar de nationale portalen en mogelijk ook naar gemeenten en andere geïnteresseerden. De productbeschrijvingen zijn publieke data.
 - De Producten API is publiek toegankelijk om te lezen
 Afnemers moeten de zekerheid hebben dat zij de door gemeenten beheerde teksten ophalen
-- De Producten API authentiseert zichzelf met een (PKI) certificaat, opdat de Nationale portalen de zekerheid hebben productteksten van gemeenten te publiceren.
+- De Producten API authenticeert zichzelf met een (PKI) certificaat, opdat de Nationale portalen de zekerheid hebben productteksten van gemeenten te publiceren.
+- De NP halen daartoe gegvens op bij het domein vng.nl
 
 ## Snelheid
 - Anonieme afnemers hebben geen garantie op responsetijd
