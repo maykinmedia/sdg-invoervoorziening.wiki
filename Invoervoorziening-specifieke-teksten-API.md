@@ -30,3 +30,8 @@ De specifieke teksten API kan bijvoorbeeld met Swaggerhub uitgeprobeerd worden
 ## Testen met de API Testvoorziening (ATV)
 De specifieke teksten API wordt getest met behulp van de API Testvoorziening. Om deze testen te kunnen bekijken is een account op de ATV nodig.
 
+## Specfifieke testen API open vragen
+- instelling rate limiting?
+- uitgifte API key's?
+- opzet postman collectie tbv testen?
+
