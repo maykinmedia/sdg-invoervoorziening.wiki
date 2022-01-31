@@ -1,7 +1,11 @@
 ## Algemene API afspraken
 - De data de die met de API wordt ontsloten is publieke data en deze dient laagdrempelig direct toegankelijk te zijn.
 
-## API specificatie
+## Welke standaarden zijn gevolgd
+### Welke keuzen binnen de standaard zijn gemaakt
+### Welke aanvullende keuzen zijn gemaakt
+
+## Specifieke teksten API specificatie
 
 De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 formaat.
 
