@@ -34,6 +34,15 @@ De specifieke teksten API wordt geautomatiseert getest met behulp van de [API Te
 
 De API wordt getest met postman [testscripts](https://github.com/maykinmedia/sdg-invoervoorziening/tree/master/testscripts)
 
-## Specifieke testen API openstaande vragen
-- wat zijn de ingestelde rate limits?
-- wat is het proces voor uitgifte API key's?
+## Toegang tot de API
+Hoewel de API publiekelijk toegankelijk is kunnen gebruikers met een API-token ongelimiteert gebruik maken van de API waar gebruikers zonder API-token wel gelimiteert worden (100 verzoeken per minuut).
+
+Tokens kunnen in de beheerinterface van van de invoervoorziening worden aangemaakt door de administrators.
+
+Na opslaan van de gegevens wordt het sleutel veld gegenereerd Deze sleutel wordt ook wel API-token genoemd. De API specificatie geeft aan hoe dit token gebruikt kan worden. Token-based authentication wordt gedaan in de header. Het veld/de key die gebruikt dient te worden is "Authorization" De Value bevat de sleutel met de prefix "Token "
+
+### Voorbeeld
+| Veld / Key         | Value                                          |
+|:-------------------|:-----------------------------------------------|
+| Authorization      | Token ozfdf46lk2huqiubeq49a14te6nnzb2b3kywzhgw |
+
