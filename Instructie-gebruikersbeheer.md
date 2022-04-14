@@ -6,8 +6,6 @@ Dit gaat via de menu-optie gebruikersbeheer. Door rechtsboven even met de muis b
 
 <img src="https://user-images.githubusercontent.com/41415562/163229201-ee78a80d-1331-45cb-9512-b156f3c4e8e3.png" alt="menu opties" width="350"/>
 
-![image](https://user-images.githubusercontent.com/41415562/163229201-ee78a80d-1331-45cb-9512-b156f3c4e8e3.png)
-
 Klik op gebruikersbeheer en je ziet een overzicht van alle gebruikers die toegang hebben tot de gegevens van jouw gemeente.
 
 ## Aanmaken nieuwe gebruiker
