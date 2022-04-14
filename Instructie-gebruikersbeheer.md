@@ -1,6 +1,10 @@
-De contactpersoon van een gemeente ontvang een uitnodiging om zich aan te melden bij de invoervoorziening. Na het inloggen kan de contactpersoon zelf accounts aanmaken voor collega's.
+Een gemeente beheert zelf de gebruikers die voor de eigen gemeente toegang hebben tot de invoervoorziening. 
+
+De contactpersoon van de gemeente ontvangt een uitnodiging om zich aan te melden bij de invoervoorziening. Na het inloggen kan de contactpersoon zelf accounts aanmaken voor collega's.
 
 Dit gaat via de menu-optie gebruikersbeheer. Door rechtsboven even met de muis boven je naam te 'hoveren' zie je de menu-opties
+
+<img src="https://user-images.githubusercontent.com/41415562/163229201-ee78a80d-1331-45cb-9512-b156f3c4e8e3.png" alt="menu opties" width="350"/>
 
 ![image](https://user-images.githubusercontent.com/41415562/163229201-ee78a80d-1331-45cb-9512-b156f3c4e8e3.png)
 
