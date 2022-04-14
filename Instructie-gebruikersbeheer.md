@@ -16,9 +16,7 @@ Klik onderin de gebruikersbeheerpagina op de knop
 
 Je kunt nu een nieuwe gebruiker aanmaken door het opgeven van een E-mailadres en een voor- en achternaam. Vervolgens geef je aan wat de rol is van de gebruiker.
 
-Er zijn twee rollen, redacteur en beheerder. Een redacteur kan de productteksten bewerken. Een beheerder kan tevens de gemeentebrede gegevens en instellingen aanmaken en wijzigen.
-
-In de tabel hieronder is dit expliciet gemaakt
+Er zijn twee rollen, redacteur en beheerder. Een redacteur kan de productteksten bewerken. Een beheerder kan tevens de gemeentebrede gegevens en instellingen aanmaken en wijzigen. In de tabel hieronder is dit expliciet gemaakt
 
 | Actie | Omschrijving | Redacteur | Beheerder |
 | --- | --- | --- | --- |
