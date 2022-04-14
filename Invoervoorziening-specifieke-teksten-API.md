@@ -6,7 +6,7 @@ De API specificatie is beschikbaar in het Open API Specification (OAS) versie 3 
 |:-------------------|:-----------------|
 | latest             | [ReDoc](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/maykinmedia/sdg-invoervoorziening/master/src/openapi.yaml), [Swagger](https://petstore.swagger.io/?url=https://raw.githubusercontent.com/maykinmedia/sdg-invoervoorziening/master/src/openapi.yaml) |
 
-Zie: [Alle versies en wijzigingen](https://github.com/maykinmedia/sdg-invoervoorziening/blob/master/CHANGELOG.rst)
+Zie de [SDG invoervoorziening readme](https://github.com/maykinmedia/sdg-invoervoorziening#api-specificatie) voor redoc en swagger links van vorige versies
 
 ## API endpoints
 
