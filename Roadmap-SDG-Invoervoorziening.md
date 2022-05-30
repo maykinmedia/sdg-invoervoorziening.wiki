@@ -3,7 +3,7 @@ Deze pagina bevat een overzicht en verwijzingen naar aankomende wijzigingen, ont
 - woensdag 25 mei de deployment van een release met de verholpen bugs en enhancements zoals te zien in https://github.com/maykinmedia/sdg-invoervoorziening/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+may+2022%22 of https://github.com/maykinmedia/sdg-invoervoorziening/projects/1
 > Bij de deployment naar ACC wordt de data van PROD overgezet om de labels en vulling gelijk te brengen tussen ACC en PROD
 - donderdag 26 mei verificatie van de wijzigingen en bugfixes door de PO.
-- maandag 30 mei na kantooruren de deployment van de bugfixes en enhancements naar Productie.
+- dinsdag 31 mei na kantooruren de deployment van de bugfixes en enhancements naar Productie.
 
 - dinsdag 7 juni worden de overigen gebruikers accounts voor de 130 gemeenten aangemaakt.
 
