@@ -7,4 +7,9 @@ Deze pagina bevat een overzicht en verwijzingen naar aankomende wijzigingen, ont
 
 - dinsdag 7 juni worden de overigen gebruikers accounts voor de 130 gemeenten aangemaakt.
 
+- eind juni wordt release 1.2.2 uitgerold met verschillende bugfixes en usability enhancements. [link issue's v1.2.2](https://github.com/maykinmedia/sdg-invoervoorziening/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Release+1.2.2%22)
+
 - medio juli komen de engelse vertalingen terug van de EU en kunnen deze worden ingelezen.
+
+- september 2022 worden verdere releases verwacht om de koppeling met DPC te realiseren en de gebruikers feedback te verwerken.
+
