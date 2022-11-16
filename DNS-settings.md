@@ -1,11 +1,9 @@
 # Uitgangspunten
-Uitgangspunt is dat het domein vng.nl stabiel genoeg is om de data > 10 jaar beschikbaar te blijven stellen. Er zijn immers nu 352 gemeenten die samen de vereniging vormen en de kans dat die alle gezamenlijk besluiten om nu de vereniging van naam te doen veranderen is klein.  
+Uitgangspunt is dat het domein vng.nl stabiel genoeg is om de data > 10 jaar beschikbaar te blijven stellen. Er zijn immers nu 344 gemeenten die samen de vereniging vormen en de kans dat die alle gezamenlijk besluiten om nu de vereniging van naam te doen veranderen is klein.  
 
 De VNG is sinds 28-02-1912 geregistreerd bij de KvK. Om duidelijk onderscheid te maken voor de data die we ontsluiten en de applicatie die we aanbieden aan de leden worden 2 subdomeinen voorgesteld.  
 
 Uitgangspunt is dat we **pdc.vng.nl** als basis gebruiken voor de invoervoorziening.  
-
-Voorstel is dat we **data.vng.nl** als basis gaan gebruiken voor de ontsluiting van databronnen die we als VNG zijnde namens de leden ontsluiten.
 
 ## Verdere uitwerking
 Om expliciet te maken dat gebruikers die van de invoervoorziening gebruik willen maken inloggen op de juiste invoervoorziening hanteren we als volledige domeinnaam voor de invoervoorziening:
