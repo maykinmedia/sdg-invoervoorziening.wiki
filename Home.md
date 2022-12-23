@@ -5,15 +5,16 @@ De API specificaties zijn beschikbaar op in de [README](https://github.com/mayki
 
 ## Gemeenten
 
-- Acceptatie [pdc-acc.vng.nl](https://pdc-acc.vng.nl/sdg/)
-- Productie [pdc.vng.nl](https://pdc.vng.nl/sdg/)
+- [Informatie](https://vng.nl/projecten/single-digital-gateway)
+- Ga naar de PDC voor de SDG voor gemeenten: [pdc.vng.nl](https://pdc.vng.nl/sdg/)
+- [Ondersteuning](https://werkenaaneenoverheid.pleio.nl/groups/view/ed87e451-f6fc-49b0-aec4-41f2358426f7/single-digital-gateway)
 
 ## Provincies
 
-- Acceptatie [sdg-acc.bij12.nl](https://sdg-acc.bij12.nl)
-- Productie [sdg.bij12.nl](https://sdg.bij12.nl)
+- Ga naar de PDC voor de SDG voor provincies: [sdg.bij12.nl](https://sdg.bij12.nl)
+- Ondersteuning: Neem contact op met [IPO](https://www.ipo.nl)
 
 ## Waterschappen
 
-- Acceptatie [sdg-acc.hetwaterschapshuis.nl](https://sdg-acc.hetwaterschapshuis.nl)
-- Productie [sdg.hetwaterschapshuis.nl](https://sdg.hetwaterschapshuis.nl)
+- Ga naar de PDC voor de SDG voor waterschappen: [sdg.hetwaterschapshuis.nl](https://sdg.hetwaterschapshuis.nl)
+- Ondersteuning: Neem contact op met [UVW](https://www.unievanwaterschappen.nl)
